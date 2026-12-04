@@ -1,0 +1,583 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Zhongshan Caiwang New Material Co., Ltd. supplies compatible printer ink for Epson, Canon, HP and Brother printers.">
+<title>Caiwang New Material | Compatible Printer Ink Supplier</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #253247;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+header {
+  background: #102b46;
+  color: white;
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #25b8a5;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+nav a {
+  color: white;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #25b8a5;
+}
+
+.hero {
+  background: linear-gradient(120deg, #102b46, #176b78);
+  color: white;
+  padding: 105px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 43px;
+  line-height: 1.25;
+  max-width: 850px;
+  margin: 0 auto 22px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #e0edf2;
+  max-width: 720px;
+  margin: 0 auto 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #20b49e;
+  color: white;
+  padding: 13px 27px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin: 6px;
+}
+
+.btn:hover {
+  background: #168b7a;
+}
+
+.btn-outline {
+  border: 1px solid white;
+  background: transparent;
+}
+
+section {
+  padding: 75px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.section-title h2 {
+  font-size: 32px;
+  color: #102b46;
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: #718096;
+}
+
+.about {
+  background: #f5f8fb;
+}
+
+.about-content {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+}
+
+.about-content p {
+  margin-bottom: 17px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.feature {
+  background: white;
+  padding: 25px;
+  border-radius: 9px;
+  text-align: center;
+  border: 1px solid #e5ebf0;
+}
+
+.feature h3 {
+  color: #176b78;
+  margin-bottom: 10px;
+}
+
+.products {
+  background: white;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.product-card {
+  border: 1px solid #e5ebf0;
+  border-radius: 9px;
+  overflow: hidden;
+  transition: 0.3s;
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.product-visual {
+  height: 155px;
+  background: linear-gradient(135deg, #eaf4f7, #d7e9ed);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 55px;
+}
+
+.product-info {
+  padding: 22px;
+}
+
+.product-info h3 {
+  color: #102b46;
+  margin-bottom: 10px;
+}
+
+.product-info p {
+  color: #718096;
+  font-size: 14px;
+}
+
+.solutions {
+  background: #f5f8fb;
+}
+
+.solution-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.solution-card {
+  background: white;
+  padding: 25px;
+  border-radius: 9px;
+  border-left: 4px solid #20b49e;
+}
+
+.solution-card h3 {
+  color: #102b46;
+  margin-bottom: 10px;
+}
+
+.advantages {
+  background: white;
+}
+
+.advantage-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  text-align: center;
+}
+
+.advantage {
+  padding: 20px 12px;
+  background: #f5f8fb;
+  border-radius: 8px;
+}
+
+.advantage h3 {
+  color: #176b78;
+  margin-bottom: 8px;
+}
+
+.contact {
+  background: #102b46;
+  color: white;
+  text-align: center;
+}
+
+.contact .section-title h2 {
+  color: white;
+}
+
+.contact .section-title p {
+  color: #d5e2eb;
+}
+
+.contact-box {
+  max-width: 650px;
+  margin: auto;
+  line-height: 2.2;
+}
+
+.contact-box a {
+  color: #55dbc2;
+}
+
+footer {
+  background: #091d30;
+  color: #b7c4cf;
+  text-align: center;
+  padding: 25px 10px;
+  font-size: 13px;
+}
+
+.whatsapp {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  background: #20b76a;
+  color: white;
+  padding: 13px 19px;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0,0,0,.2);
+  z-index: 200;
+}
+
+@media(max-width: 768px) {
+  .hero {
+    padding: 75px 0;
+  }
+
+  .hero h1 {
+    font-size: 31px;
+  }
+
+  .features,
+  .product-grid,
+  .solution-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .advantage-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">CAIWANG<span>.</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#products">Products</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container">
+    <h1>Your Trusted Partner in Compatible Printer Ink Solutions</h1>
+    <p>
+      Professional ink solutions for Epson, Canon, HP and Brother printers.
+      Supporting distributors, wholesalers and printing businesses worldwide.
+    </p>
+    <a href="#products" class="btn">Explore Our Products</a>
+    <a href="#contact" class="btn btn-outline">Contact Us</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-title">
+      <h2>About Caiwang</h2>
+      <p>Your Partner in Printing Ink Supply</p>
+    </div>
+
+    <div class="about-content">
+      <p>
+        Zhongshan Caiwang New Material Co., Ltd. is a supplier
+        specializing in compatible printer ink solutions.
+        We focus on providing a range of ink products for
+        Epson, Canon, HP and Brother printers.
+      </p>
+
+      <p>
+        Our product range covers dye ink, pigment ink,
+        sublimation ink, heat transfer ink, DTF ink,
+        edible ink and cleaning solutions.
+      </p>
+
+      <p>
+        We work with international distributors, wholesalers,
+        printing shops and businesses, offering product
+        selection and supply support based on different market needs.
+      </p>
+
+      <div class="features">
+        <div class="feature">
+          <h3>Wide Product Range</h3>
+          <p>Multiple ink types and printer model compatibility.</p>
+        </div>
+
+        <div class="feature">
+          <h3>Flexible Orders</h3>
+          <p>Discuss order quantities according to your requirements.</p>
+        </div>
+
+        <div class="feature">
+          <h3>Global B2B Supply</h3>
+          <p>Supporting overseas distributors and business partners.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Products</h2>
+      <p>Compatible Ink Solutions for Different Printing Applications</p>
+    </div>
+
+    <div class="product-grid">
+
+      <div class="product-card">
+        <div class="product-visual">🖨️</div>
+        <div class="product-info">
+          <h3>Dye Ink</h3>
+          <p>Compatible dye ink for selected Epson, Canon,
+          HP and Brother printer models.</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-visual">🎨</div>
+        <div class="product-info">
+          <h3>Pigment Ink</h3>
+          <p>Pigment ink solutions for compatible printing
+          applications and selected models.</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-visual">🌈</div>
+        <div class="product-info">
+          <h3>Sublimation Ink</h3>
+          <p>Ink solutions for sublimation printing
+          applications.</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-visual">🧴</div>
+        <div class="product-info">
+          <h3>Heat Transfer Ink</h3>
+          <p>Heat transfer ink solutions for compatible
+          Epson printing systems.</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-visual">💧</div>
+        <div class="product-info">
+          <h3>DTF Ink</h3>
+          <p>DTF ink products for direct-to-film
+          printing applications.</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-visual">🧪</div>
+        <div class="product-info">
+          <h3>Other Ink Solutions</h3>
+          <p>Edible ink, universal ink, bulk ink
+          and cleaning solutions.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="solutions" id="solutions">
+  <div class="container">
+    <div class="section-title">
+      <h2>Why Work With Us?</h2>
+      <p>Solutions for Your Printing Ink Business</p>
+    </div>
+
+    <div class="solution-grid">
+      <div class="solution-card">
+        <h3>For Distributors</h3>
+        <p>Product selection support for local wholesale
+        and distribution businesses.</p>
+      </div>
+
+      <div class="solution-card">
+        <h3>For Wholesalers</h3>
+        <p>Compatible ink options for different printer
+        models and market demands.</p>
+      </div>
+
+      <div class="solution-card">
+        <h3>For Printing Shops</h3>
+        <p>Ink solutions for everyday printing and
+        different application needs.</p>
+      </div>
+
+      <div class="solution-card">
+        <h3>For Importers</h3>
+        <p>Discuss product specifications, quantities,
+        packaging and shipping arrangements.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="advantages">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Commitment</h2>
+      <p>Building Long-Term Business Relationships</p>
+    </div>
+
+    <div class="advantage-grid">
+      <div class="advantage">
+        <h3>Quality</h3>
+        <p>Product-focused supply</p>
+      </div>
+
+      <div class="advantage">
+        <h3>Service</h3>
+        <p>Responsive communication</p>
+      </div>
+
+      <div class="advantage">
+        <h3>Flexibility</h3>
+        <p>Multiple product options</p>
+      </div>
+
+      <div class="advantage">
+        <h3>Partnership</h3>
+        <p>Long-term cooperation</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-title">
+      <h2>Let's Talk Business</h2>
+      <p>Looking for a reliable compatible ink supplier?
+      Get in touch with us today.</p>
+    </div>
+
+    <div class="contact-box">
+      <p><strong>Company:</strong>
+      Zhongshan Caiwang New Material Co., Ltd.</p>
+
+      <p><strong>Email:</strong>
+      <a href="mailto:lisa@colorkingcn.com">
+      lisa@colorkingcn.com</a></p>
+
+      <p><strong>WhatsApp:</strong>
+      <a href="https://wa.me/8618025697387">
+      +86 180 2569 7387</a></p>
+
+      <a href="https://wa.me/8618025697387" class="btn">
+      Chat on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Zhongshan Caiwang New Material Co., Ltd.
+  All Rights Reserved.</p>
+  <p>Compatible Printer Ink Solutions</p>
+  <p>All third-party brand names are used only to
+  indicate product compatibility. We are not affiliated
+  with or endorsed by these brands.</p>
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/8618025697387"
+target="_blank">WhatsApp Us</a>
+
+</body>
+</html>
